@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
 <title>Builders do Futuro</title>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Instrument+Serif:ital@0;1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -416,9 +416,65 @@ footer{background:var(--ink);border-top:3px solid var(--accent);padding:48px 80p
   .avatar-wrap{position:static}
   .bio-duo{grid-template-columns:1fr}
 }
+@media(max-width:1024px){
+  .hero{grid-template-columns:1fr}
+  .hero-r{display:none}
+  .about,.tools-sec,.quem,.fg-inner,.demo{grid-template-columns:1fr;gap:40px}
+  .ciclos-grid,.motiv-grid{grid-template-columns:1fr 1fr}
+  .about,.tools-sec,.quem,.motiv-sec,.ciclos-wrap{padding:60px 32px}
+  .fg-sec,.demo{margin:0 32px 60px}
+  .fg-l,.fg-r{padding:48px 32px}
+  .demo{padding:48px 32px}
+  .quote-sec{padding:60px 32px}
+  footer{flex-direction:column;gap:20px;text-align:center}
+  .f-info{text-align:center}
+  .avatar-wrap{position:static}
+  .bio-duo{grid-template-columns:1fr}
+}
 @media(max-width:640px){
   .ciclos-grid,.motiv-grid{grid-template-columns:1fr}
-  .hero-stats{grid-template-columns:repeat(3,1fr)}
+
+  /* Header mobile */
+  .site-header{padding:0 16px;height:56px}
+  .hdr-nav a{padding:8px 10px;font-size:9px;letter-spacing:.08em}
+  body{padding-top:56px}
+
+  /* Hero mobile */
+  .hero-l{
+    padding:32px 20px 40px;
+    gap:24px;
+    min-height:calc(100vh - 56px);
+    justify-content:center;
+  }
+  .hero-title{
+    font-size:clamp(38px,11vw,60px);
+    line-height:.9;
+    letter-spacing:-.03em;
+  }
+  .hero-title .ol{-webkit-text-stroke:1px var(--paper)}
+  .hero-sub{font-size:16px;line-height:1.5;max-width:100%}
+  .badge{font-size:9px;padding:7px 12px}
+  .btn{padding:14px 24px;font-size:11px}
+
+  /* Outras seções */
+  .about,.motiv-sec,.quem{padding:48px 20px}
+  .ciclos-wrap{padding:48px 20px}
+  .tools-sec{padding:48px 20px}
+  .resumo-sec{padding:48px 20px}
+  .resumo-ciclos,.resumo-bottom{grid-template-columns:1fr}
+  .prog-cards{grid-template-columns:1fr}
+  .tools-grid{grid-template-columns:repeat(3,1fr)}
+  .fg-sec,.demo{margin:0 16px 48px}
+  .fg-l,.fg-r{padding:36px 20px}
+  .demo{padding:36px 20px}
+  .quote-sec{padding:48px 20px}
+  footer{padding:36px 20px}
+  .re-cards{grid-template-columns:1fr}
+  .contato-sec{padding:60px 20px}
+}
+@media(max-width:380px){
+  .hero-title{font-size:36px}
+  .hdr-nav a{font-size:8px;padding:6px 8px;letter-spacing:.04em}
 }
 </style>
 </head>
